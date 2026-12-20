@@ -1,0 +1,86 @@
+{
+  "title": "VTA Collection — устаревший проект сбора данных ВТА (замещён fusion-collection)",
+  "tags": ["archived"],
+  "priority_patterns": [
+    "README.md",
+    "AGENTS.md",
+    "vta_collection/__main__.py",
+    "vta_collection/main_window.py"
+  ],
+  "always_ignore": [
+    "screenshot.png",
+    "uv.lock",
+    ".python-version",
+    "CLAUDE.md",
+    "GEMINI.md",
+    ".claude/**",
+    ".vscode/**",
+    "adam_docs/**",
+    "assets/*.png",
+    "assets/*.svg",
+    "vta_collection/ui/**"
+  ],
+  "categories": [
+    {
+      "id": "docs",
+      "title": "VTA-Collection: документация и руководство",
+      "patterns": [
+        "README.md",
+        "CHANGELOG.md",
+        "AGENTS.md",
+        "LICENSE*"
+      ],
+      "default": false,
+      "description": "Описание приложения ВТА, история изменений, ролевые инструкции и лицензии",
+      "tags": ["project", "docs"]
+    },
+    {
+      "id": "core",
+      "title": "VTA-Collection: ядро, драйверы ADAM и интерфейс",
+      "patterns": [
+        "vta_collection/*.py",
+        "vta_collection/heater/*.py",
+        "assets/*.ui",
+        "assets/*.qrc"
+      ],
+      "default": false,
+      "description": "Драйверы модулей ADAM-4011/4021/4520, термопары, компенсация холодного спая, контур управления нагревом и GUI",
+      "tags": ["project", "programming"]
+    },
+    {
+      "id": "tests",
+      "title": "VTA-Collection: тесты",
+      "patterns": [
+        "tests/*.py"
+      ],
+      "default": false,
+      "description": "Модульные тесты калибровки и расчётных модулей",
+      "tags": ["project", "tests"]
+    },
+    {
+      "id": "utils",
+      "title": "VTA-Collection: утилиты",
+      "patterns": [
+        "devtools/*.py"
+      ],
+      "default": false,
+      "description": "Сборочные и вспомогательные утилиты разработки",
+      "tags": ["project", "programming"]
+    },
+    {
+      "id": "build",
+      "title": "VTA-Collection: сборка и среда",
+      "patterns": [
+        "pyproject.toml",
+        "mypy.ini",
+        "vulture_whitelist.py",
+        ".pre-commit-config.yaml",
+        "*.cmd",
+        ".gitignore"
+      ],
+      "default": false,
+      "description": "Конфигурация пакета uv, линтеров, vulture, pre-commit и скрипты сборки",
+      "tags": ["project", "config"]
+    }
+  ]
+}
